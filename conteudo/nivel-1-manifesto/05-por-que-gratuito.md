@@ -65,6 +65,8 @@ A gratuidade não é incondicional. O aluno entra gratuitamente, mas entra com c
 
 **Compromisso 2 — Entregar o critério de certificação.** Para virar "Profissional 2027 Certificado", o aluno entrega 1 diagnóstico pago real (não fictício) + 1 piloto em PME real (não simulado). Sem esses dois entregáveis, o aluno permanece como "Aluno do Programa". Não é certificado. Não pode usar o selo. Esse filtro é o mecanismo de qualidade sem cobrança monetária: quem entrega passa, quem só assiste fica no nível básico.
 
+> **Atenção (19/10/2026):** este critério é a **conclusão do programa Profissional 2027**, um selo próprio deste curso. **Não é a certificação INEMA.** A certificação INEMA de qualificação (Consultor, Auditor, Mentor e Treinador de IA) é a do [Profissional 2030](https://eventos.inema.pro/prof2030/), com prova no cert.inema.pro.
+
 **Compromisso 3 — Contribuir para a comunidade.** Comunidade só funciona se quem chega como novato em algum momento ajuda outros novatos quando se tornar experiente. Não há contrato formal disso. Há expectativa cultural explícita. Quem só consome, sem contribuir, eventualmente é identificado e a comunidade naturalmente se afasta.
 
 **Compromisso 4 — Ética comercial mínima.** Egressos do programa não devem replicar os anti-padrões comerciais documentados nas pesquisas: vender ferramenta em vez de resultado, prometer "R$ 10 mil em 30 dias", implementar sem diagnóstico, abandonar cliente após o go-live, ignorar LGPD. O selo "Profissional 2027" não é registrado como marca restritiva, mas quem o usa de forma incompatível com os padrões éticos da curadoria perde a referência pública do programa e pode ser sinalizado pela comunidade.

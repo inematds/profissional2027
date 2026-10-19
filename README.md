@@ -15,7 +15,7 @@ Construído pela comunidade [inema.vip](https://inema.vip) e publicado em texto 
 - **Distribuição:** comunidade inema.vip + plataforma inema.club + redes sociais (500k seguidores).
 - **Método:** **DPIA** — Diagnosticar → Processar → Instruir → Automatizar, com Acompanhamento como loop externo de manutenção.
 - **Duração:** 10–12 semanas, ~100 horas.
-- **Certificação:** mediante entrega de 1 diagnóstico pago real + 1 piloto em PME real.
+- **Conclusão (selo próprio do programa, não é a certificação INEMA):** mediante entrega de 1 diagnóstico pago real + 1 piloto em PME real. A certificação INEMA é a do [Profissional 2030](https://eventos.inema.pro/prof2030/).
 - **Foco geográfico:** Brasil, português brasileiro.
 - **Modelo de relação:** mercado aberto, sem franquia, sem selo restritivo.
 

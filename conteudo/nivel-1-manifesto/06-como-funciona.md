@@ -83,6 +83,8 @@ O conteúdo canônico do método está no Nível 2 — Manual DPIA. Todo o progr
 
 ## Critério de certificação
 
+> **Atenção (19/10/2026):** este critério é a **conclusão do programa Profissional 2027**, um selo próprio deste curso. **Não é a certificação INEMA.** A certificação INEMA de qualificação (Consultor, Auditor, Mentor e Treinador de IA) é a do [Profissional 2030](https://eventos.inema.pro/prof2030/), com prova no cert.inema.pro.
+
 A certificação não vem por completar módulos. Vem por entregar resultado real no mercado.
 
 **Critério único e duplo:**
